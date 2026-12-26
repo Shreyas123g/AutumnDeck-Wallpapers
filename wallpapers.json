@@ -132,6 +132,23 @@
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/namib-crimson-dunes/preview.jpg",
       "preview_sha256": "3B3E44779C98BBBB84EF0C617789953AB0CBFD6F37A0D44A7160268DA654FDDB",
       "source_url": "https://commons.wikimedia.org/wiki/File:Namib-Naukluft_Sand_Dunes_(2011).jpg"
+    },
+    {
+      "id": "carina-cosmic-cliffs",
+      "name": "Cosmic Cliffs — Carina",
+      "author": "NASA, ESA, CSA, STScI",
+      "author_handle": "nasa-stsci",
+      "category": "Sci-Fi",
+      "kind": "image",
+      "description": "James Webb Space Telescope NIRCam portrait of the Carina Nebula (Public Domain).",
+      "resolution": "1080p",
+      "file_ext": "jpg",
+      "file_size": 447607,
+      "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/carina-cosmic-cliffs.jpg",
+      "media_sha256": "0D90B58DB3C0EE65650785FB08CD380F45AFB5D0432306B8C48D5874CE56F7D8",
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/carina-cosmic-cliffs/preview.jpg",
+      "preview_sha256": "FDE803C9BAF298CEB1E79828FC9D3E3A8896CA66D3E58D8466E7CEA64F68A282",
+      "source_url": "https://images.nasa.gov/details/carina_nebula"
     }
   ]
 }
