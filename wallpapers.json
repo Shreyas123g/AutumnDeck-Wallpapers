@@ -50,6 +50,22 @@
       "media_sha256": "06B671415D9563B39B8E54D0A0B6FADFB84B7906ACA99B9A3F86A5F83AC565AA",
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/obsidian-amber-silk/preview.jpg",
       "preview_sha256": "9FB011CB8B144F1AE177F25E03337EC541A3184A34EBD147A0D65B446B5C79D7"
+    },
+    {
+      "id": "kyoto-twilight-drift",
+      "name": "Kyoto Twilight Drift",
+      "author": "AutumnDeck Studio",
+      "author_handle": "autumndeck-studio",
+      "category": "Anime",
+      "kind": "video",
+      "description": "Seamless 1080p anime dusk loop with gentle cinematic drift and twilight shimmer.",
+      "resolution": "1080p",
+      "file_ext": "mp4",
+      "file_size": 5276907,
+      "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/kyoto-twilight-drift.mp4",
+      "media_sha256": "7E7E526EBF0E1F737CD3FE313368747395409E882BA79797B8C2DEE179F732EA",
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/kyoto-twilight-drift/preview.jpg",
+      "preview_sha256": "AF9961F2CA031F04D4129BD7BC5A496E808F27DF58BD4D5124B92002D1947B32"
     }
   ]
 }
