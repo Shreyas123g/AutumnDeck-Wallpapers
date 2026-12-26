@@ -17,6 +17,23 @@
       "media_sha256": "B45CAB5119544741895D18FBEDF934B3B92CDEFA2251757E7E8DF8A007215A40",
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/kyoto-twilight-alley/preview.jpg",
       "preview_sha256": "43E3A2A29A572010739A23D2B8D05009DFA5C97C710A4429544E03754D9BB4BE"
+    },
+    {
+      "id": "iss-emerald-aurora",
+      "name": "ISS Emerald Aurora",
+      "author": "NASA Goddard",
+      "author_handle": "nasa-goddard",
+      "category": "Sci-Fi",
+      "kind": "video",
+      "description": "Real ISS orbital pass over emerald Northern Lights and Earth city lights (Public Domain).",
+      "resolution": "1080p",
+      "file_ext": "mp4",
+      "file_size": 5537165,
+      "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/iss-emerald-aurora.mp4",
+      "media_sha256": "0B9EE71C8A2A1DBF8BB30DCFBDF28E30DD9719ECA6D1B60D30B8A7358EA957AE",
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/iss-emerald-aurora/preview.jpg",
+      "preview_sha256": "1686F555558401CEE90CD2B20E8D96D083A34164FBBC8B175BA2DD5395E980C8",
+      "source_url": "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit"
     }
   ]
 }
