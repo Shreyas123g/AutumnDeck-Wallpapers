@@ -34,6 +34,22 @@
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/iss-emerald-aurora/preview.jpg",
       "preview_sha256": "1686F555558401CEE90CD2B20E8D96D083A34164FBBC8B175BA2DD5395E980C8",
       "source_url": "https://images.nasa.gov/details/GSFC_20190419_Earth_m13188_Orbit"
+    },
+    {
+      "id": "obsidian-amber-silk",
+      "name": "Obsidian Amber Silk",
+      "author": "AutumnDeck Studio",
+      "author_handle": "autumndeck-studio",
+      "category": "AMOLED",
+      "kind": "image",
+      "description": "Pure OLED pitch-black canvas with a sculpted molten-amber crystal ribbon.",
+      "resolution": "1440p",
+      "file_ext": "jpg",
+      "file_size": 122663,
+      "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/obsidian-amber-silk.jpg",
+      "media_sha256": "06B671415D9563B39B8E54D0A0B6FADFB84B7906ACA99B9A3F86A5F83AC565AA",
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/obsidian-amber-silk/preview.jpg",
+      "preview_sha256": "9FB011CB8B144F1AE177F25E03337EC541A3184A34EBD147A0D65B446B5C79D7"
     }
   ]
 }
