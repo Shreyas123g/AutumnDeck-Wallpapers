@@ -82,6 +82,23 @@
       "media_sha256": "2DBE63BCA3E6EB6B98E3EEE5760B3C510D0A7FF90E8D997A0B7B5D53B04806A7",
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/alpine-golden-fjord/preview.jpg",
       "preview_sha256": "675CE632887E03951A9293F0ACFF12054211B97AFEDDCCB696076DE10B754A20"
+    },
+    {
+      "id": "miyajima-sunset-torii",
+      "name": "Miyajima Sunset Torii",
+      "author": "Jakub Hałun",
+      "author_handle": "jakub-halun",
+      "category": "Nature",
+      "kind": "image",
+      "description": "Itsukushima floating torii gate at golden sunset in Miyajima, Japan (CC BY 4.0).",
+      "resolution": "4K",
+      "file_ext": "jpg",
+      "file_size": 1564443,
+      "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/miyajima-sunset-torii.jpg",
+      "media_sha256": "9E569CAE559A80B549922F1CF7E9780DFDFC5CEA45F130972771B035E6BB7A46",
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/miyajima-sunset-torii/preview.jpg",
+      "preview_sha256": "0880233C9A3881DC625B2ED36063822FC3BE2E2F4ECA3EA46DB253A6C3323CF6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset,_Miyajima,_Japan,_20240816_1812_4144.jpg"
     }
   ]
 }
