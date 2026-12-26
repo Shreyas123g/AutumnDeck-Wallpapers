@@ -117,6 +117,25 @@
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/juno-jupiter-marble/preview.jpg",
       "preview_sha256": "EC07013C077B683ACDB365E32758C6CB9CF3799C59A270048002EB8B91D35E9B",
       "source_url": "https://images.nasa.gov/details/PIA26350"
+    },
+    {
+      "id": "leaf",
+      "name": "Leaf",
+      "author": "shreyas",
+      "author_handle": "shreyasapextutorial2020-png",
+      "avatar_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/creators/shreyasapextutorial2020-png.jpg",
+      "avatar_sha256": "374CFE1A848F6542FE482F393F0E1DD349C293D5180F1302CBF145F7B114179F",
+      "kind": "image",
+      "category": "Nature",
+      "description": "",
+      "resolution": "6960x4640",
+      "file_ext": "jpg",
+      "file_size": 1143746,
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/leaf/preview.jpg",
+      "preview_sha256": "2d9f0fda3d80efa2fe3aabc87b7bc231c7d527a7f7cdcdb4a70d8dc63f35ab72",
+      "media_url": "https://github.com/shreyasapextutorial2020-png/AutumnDeck-Wallpapers/releases/download/sub-leaf-1798300013/leaf.jpg",
+      "media_sha256": "1d8cd0702109087881b00e90140e5419a0191056ce9862e3fd421e94e902abde",
+      "min_version": "2.2.9"
     }
   ]
 }
