@@ -117,6 +117,25 @@
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/juno-jupiter-marble/preview.jpg",
       "preview_sha256": "EC07013C077B683ACDB365E32758C6CB9CF3799C59A270048002EB8B91D35E9B",
       "source_url": "https://images.nasa.gov/details/PIA26350"
+    },
+    {
+      "id": "imresizer-resize-screenshot-2026-12",
+      "name": "imresizer resize Screenshot 2026 12",
+      "author": "shreyas",
+      "author_handle": "shreyasapextutorial2020-png",
+      "avatar_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/creators/shreyasapextutorial2020-png.jpg",
+      "avatar_sha256": "99DCC385C3532037112F6675454D52870FC72AE218DCF33E459F659B1138D265",
+      "kind": "image",
+      "category": "Nature",
+      "description": "",
+      "resolution": "1376x768",
+      "file_ext": "jpg",
+      "file_size": 848960,
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/imresizer-resize-screenshot-2026-12/preview.jpg",
+      "preview_sha256": "f448e7495853f8241465042d246647170ecc196854607a8addab7c2fa006a8b2",
+      "media_url": "https://github.com/shreyasapextutorial2020-png/AutumnDeck-Wallpapers/releases/download/sub-imresizer-resize-screenshot-2026-12-1798300586/imresizer-resize-screenshot-2026-12.jpg",
+      "media_sha256": "698eac99da1ec435706d974d109cae9e224c77e73f1cc39d9263574ee24bce8d",
+      "min_version": "2.2.9"
     }
   ]
 }
