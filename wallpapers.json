@@ -66,6 +66,22 @@
       "media_sha256": "7E7E526EBF0E1F737CD3FE313368747395409E882BA79797B8C2DEE179F732EA",
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/kyoto-twilight-drift/preview.jpg",
       "preview_sha256": "AF9961F2CA031F04D4129BD7BC5A496E808F27DF58BD4D5124B92002D1947B32"
+    },
+    {
+      "id": "alpine-golden-fjord",
+      "name": "Alpine Golden Fjord",
+      "author": "AutumnDeck Studio",
+      "author_handle": "autumndeck-studio",
+      "category": "Nature",
+      "kind": "image",
+      "description": "Golden hour Nordic granite peaks mirrored in still emerald fjord water.",
+      "resolution": "1440p",
+      "file_ext": "jpg",
+      "file_size": 396738,
+      "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/alpine-golden-fjord.jpg",
+      "media_sha256": "2DBE63BCA3E6EB6B98E3EEE5760B3C510D0A7FF90E8D997A0B7B5D53B04806A7",
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/alpine-golden-fjord/preview.jpg",
+      "preview_sha256": "675CE632887E03951A9293F0ACFF12054211B97AFEDDCCB696076DE10B754A20"
     }
   ]
 }
