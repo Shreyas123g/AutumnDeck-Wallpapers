@@ -149,6 +149,23 @@
       "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/carina-cosmic-cliffs/preview.jpg",
       "preview_sha256": "FDE803C9BAF298CEB1E79828FC9D3E3A8896CA66D3E58D8466E7CEA64F68A282",
       "source_url": "https://images.nasa.gov/details/carina_nebula"
+    },
+    {
+      "id": "juno-jupiter-marble",
+      "name": "Jupiter Cloud Marble",
+      "author": "NASA / JPL-Caltech / Jackie Branc",
+      "author_handle": "nasa-jpl-jackie-branc",
+      "category": "Abstract",
+      "kind": "image",
+      "description": "Swirling amber and cobalt storm bands on Jupiter's horizon from JunoCam (CC BY).",
+      "resolution": "4K",
+      "file_ext": "jpg",
+      "file_size": 335795,
+      "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/juno-jupiter-marble.jpg",
+      "media_sha256": "544D822A56E61D18B667C7195FF76E8B4E3F7B29D643C166003AA10BF272A152",
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/juno-jupiter-marble/preview.jpg",
+      "preview_sha256": "EC07013C077B683ACDB365E32758C6CB9CF3799C59A270048002EB8B91D35E9B",
+      "source_url": "https://images.nasa.gov/details/PIA26350"
     }
   ]
 }
