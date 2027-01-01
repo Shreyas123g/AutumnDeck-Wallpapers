@@ -136,6 +136,25 @@
       "media_url": "https://github.com/Shreyas123g/AutumnDeck-Wallpapers/releases/download/media-v1/imresizer-resize-screenshot-2026-12.jpg",
       "media_sha256": "698EAC99DA1EC435706D974D109CAE9E224C77E73F1CC39D9263574EE24BCE8D",
       "min_version": "2.2.9"
+    },
+    {
+      "id": "minecraft-autumn-mountains-cozy-4k-l",
+      "name": "Minecraft Autumn Mountains Cozy 4K L",
+      "author": "Tomplayz-Tech",
+      "author_handle": "tomplayz-tech",
+      "avatar_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/creators/tomplayz-tech.jpg",
+      "avatar_sha256": "C244F2FB58EFE84088846C91F6260FEF0F75DEA5D0CE95A858E40B89E064984F",
+      "kind": "video",
+      "category": "Nature",
+      "description": "",
+      "resolution": "Video Loop",
+      "file_ext": "mp4",
+      "file_size": 39625927,
+      "preview_url": "https://raw.githubusercontent.com/Shreyas123g/AutumnDeck-Wallpapers/main/wallpapers/minecraft-autumn-mountains-cozy-4k-l/preview.jpg",
+      "preview_sha256": "2ff3238a818cec58351634d9cb8befe48e531e3e4b6985766f992647a9644c27",
+      "media_url": "https://github.com/Tomplayz-Tech/AutumnDeck-Wallpapers/releases/download/sub-minecraft-autumn-mountains-cozy-4k-l-1798777428/minecraft-autumn-mountains-cozy-4k-l.mp4",
+      "media_sha256": "cb588a4d344d01777804402244f6597e1e351271a19886466061ea56e3610b23",
+      "min_version": "2.3.2"
     }
   ]
 }
